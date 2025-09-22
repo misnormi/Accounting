@@ -1,0 +1,6 @@
+student_id,first_name,last_name,email,course,balance
+STU009,Alice,Johnson,alice.johnson@university.edu,Computer Science,1500.75
+STU010,Bob,Wilson,,Engineering,2500.50
+STU011,Carol,Martinez,carol.martinez@university.edu,Psychology,3200.25
+STU012,Daniel,Thompson,,Mathematics,950.00
+STU013,Eva,Garcia,eva.garcia@university.edu,Biology,2750.80
